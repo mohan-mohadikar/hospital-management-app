@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtualenv / Poetry
+.venv/
+.env
+.env.*
+
+# Migrations cache
+migrations/versions/*.pyc
+
+# Logs
+*.log
+
+# IDE configs
+.vscode/
+.idea/
+
+# Docker / Podman
+*.pid
+*.sock
